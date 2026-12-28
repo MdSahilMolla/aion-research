@@ -1,0 +1,36 @@
+id,stratum,year,citekey,title,url,accessed
+T01,Technical paper,2021,wang2021tent,Tent: Fully Test-Time Adaptation by Entropy Minimization,https://arxiv.org/abs/2006.10726v3,2026-12-29
+T02,Technical paper,2022,niu2022eata,Efficient Test-Time Model Adaptation without Forgetting,https://arxiv.org/abs/2204.02610v2,2026-12-29
+T03,Technical paper,2023,zhao2023pitfalls,On Pitfalls of Test-Time Adaptation,https://arxiv.org/abs/2306.03536v1,2026-12-29
+T04,Technical paper,2023,wu2023dia,Uncovering Adversarial Risks of Test-Time Adaptation,https://arxiv.org/abs/2301.12576v2,2026-12-29
+T05,Technical paper,2024,balaguer2024,"RAG vs Fine-tuning: Pipelines, Tradeoffs, and a Case Study on Agriculture",https://arxiv.org/abs/2401.08406v3,2026-12-29
+T06,Technical paper,2024,ovadia2024,Fine-Tuning or Retrieval? Comparing Knowledge Injection in LLMs,https://arxiv.org/abs/2312.05934v3,2026-12-29
+T07,Technical paper,2024,barnett2024,Seven Failure Points When Engineering a Retrieval Augmented Generation System,https://arxiv.org/abs/2401.05856v1,2026-12-29
+T08,Technical paper,2023,chen2023frugal,FrugalGPT,https://arxiv.org/abs/2305.05176v1,2026-12-29
+T09,Technical paper,2025,ong2025routellm,RouteLLM: Learning to Route LLMs with Preference Data,https://arxiv.org/abs/2406.18665v4,2026-12-29
+T10,Technical paper,2025,shafran2025,Rerouting LLM Routers,https://arxiv.org/abs/2501.01818v1,2026-12-29
+T11,Technical paper,2024,snell2024,Scaling LLM Test-Time Compute Optimally can be More Effective than Scaling Model Parameters,https://arxiv.org/abs/2408.03314v1,2026-12-29
+T12,Technical paper,2023,mahadevan2023,Cost-Effective Retraining of Machine Learning Models,https://arxiv.org/abs/2310.04216v1,2026-12-29
+E01,Environmental measurement or debate,2024,luccioni2024,Power Hungry Processing: Watts Driving the Cost of AI Deployment?,https://arxiv.org/abs/2311.16863v3,2026-12-29
+E02,Environmental measurement or debate,2025,elsworth2025,Measuring the environmental impact of delivering AI at Google Scale,https://arxiv.org/abs/2508.15734v1,2026-12-29
+E03,Environmental measurement or debate,2025,jegham2025,How Hungry is AI?,https://arxiv.org/abs/2505.09598v6,2026-12-29
+E04,Environmental measurement or debate,2025,kim2025,The Cost of Dynamic Reasoning,https://arxiv.org/abs/2506.04301v2,2026-12-29
+E05,Environmental measurement or debate,2025,fernandez2025,Energy Considerations of Large Language Model Inference and Efficiency Optimizations,https://arxiv.org/abs/2504.17674v1,2026-12-29
+E06,Environmental measurement or debate,2024,husom2024,The Price of Prompting,https://arxiv.org/abs/2407.16893v2,2026-12-29
+E07,Environmental measurement or debate,2025,luccioni2025,From Efficiency Gains to Rebound Effects,https://arxiv.org/abs/2501.16548v2,2026-12-29
+E08,Environmental measurement or debate,2021,wu2021,"Sustainable AI: Environmental Implications, Challenges and Opportunities",https://arxiv.org/abs/2111.00364v2,2026-12-29
+E09,Environmental measurement or debate,2025,mistral2025,Our contribution to a global environmental standard for AI,https://mistral.ai/news/our-contribution-to-a-global-environmental-standard-for-ai,2026-12-29
+P01,Practitioner study,2025,sampatsing2025,How Do Companies Manage the Environmental Sustainability of AI?,https://arxiv.org/abs/2505.07317v2,2026-12-29
+P02,Practitioner study,2025,demartino2025,Sustainability of Machine Learning-Enabled Systems: The ML Practitioner's Perspective,https://arxiv.org/abs/2511.00901v1,2026-12-29
+P03,Practitioner study,2022,shankar2022,Operationalizing Machine Learning: An Interview Study,https://arxiv.org/abs/2209.09125v1,2026-12-29
+P04,Practitioner study,2022,paleyes2022,Challenges in Deploying Machine Learning: a Survey of Case Studies,https://arxiv.org/abs/2011.09926v3,2026-12-29
+V01,Provider documentation,2026,openaiopt,OpenAI API docs: Model optimization,https://developers.openai.com/api/docs/guides/model-optimization,2026-12-29
+V02,Provider documentation,2026,openaiacc,OpenAI API docs: Optimizing LLM accuracy,https://developers.openai.com/api/docs/guides/optimizing-llm-accuracy,2026-12-29
+V03,Provider documentation,2026,awsrouting,Amazon Bedrock: Intelligent prompt routing,https://docs.aws.amazon.com/bedrock/latest/userguide/prompt-routing.html,2026-12-29
+V04,Provider documentation,2024,anthropicagents,Anthropic: Building effective agents,https://www.anthropic.com/engineering/building-effective-agents,2026-12-29
+V05,Provider documentation,2026,anthropiccache,Claude docs: Prompt caching,https://platform.claude.com/docs/en/build-with-claude/prompt-caching,2026-12-29
+V06,Provider documentation,2026,googlecache,Gemini API docs: Context caching,https://ai.google.dev/gemini-api/docs/caching,2026-12-29
+V07,Provider documentation,2026,databricks,Databricks: RAG vs Fine Tuning,https://www.databricks.com/blog/rag-vs-fine-tuning,2026-12-29
+R01,Regulation or standard,2024,aiact,Regulation (EU) 2024/1689 (Artificial Intelligence Act),https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202401689,2026-12-29
+R02,Regulation or standard,2023,nist2023,NIST AI 100-1: AI Risk Management Framework 1.0,https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf,2026-12-29
+R03,Regulation or standard,2026,sci,Software Carbon Intensity (SCI) Specification,https://sci.greensoftware.foundation/,2026-12-29

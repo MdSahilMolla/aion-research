@@ -1,0 +1,89 @@
+segment,doc_id,locator,paraphrased_evidence,code,theme
+S001,T01,p.1,"Motivates adaptation at test time by missing source data, impractical reprocessing and accuracy need; training is left unaltered",freshness-vs-consistency,Business trade-offs
+S002,T02,p.1,"Existing methods need backward computation per test sample, a prediction cost many applications cannot bear",work-moves-to-operations,Relocated work
+S003,T02,p.1-2,Adapting to shifted data can severely degrade results on the original distribution (forgetting),freshness-vs-consistency,Business trade-offs
+S004,T03,"p.1, p.4",Hyperparameters strongly affect the outcome and are very hard to choose without knowing the shift in advance,work-moves-to-operations,Relocated work
+S005,T03,p.1,Even under optimal conditions no tested method handles all common shift types,retraining-preferred,Limits of the no-retraining claim
+S006,T03,p.1,Effect depends strongly on the quality of the pre-trained model,retraining-preferred,Limits of the no-retraining claim
+S007,T04,p.1-2,A small share of malicious samples in a batch changes predictions for benign users,adaptivity-vs-assurance,Business trade-offs
+S008,T04,p.1,Authors ask deployers to weigh utility against security,adaptivity-vs-assurance,Business trade-offs
+S009,T05,p.29 (Table 23),RAG has low initial cost but larger prompts and more verbose output; fine-tuning has high initial cost and minimal input tokens,upfront-vs-per-query,Business trade-offs
+S010,T05,p.29,"Fine-tuning gives precise, brief output and is described as more efficient for large data sets",retraining-preferred,Limits of the no-retraining claim
+S011,T06,"p.1, p.5","RAG consistently beats unsupervised fine-tuning for factual knowledge, including current events",freshness-vs-consistency,Business trade-offs
+S012,T07,"p.1, p.5",A RAG system can be validated only in operation and its robustness evolves,work-moves-to-operations,Relocated work
+S013,T07,p.5 (Table 2),"RAG systems need continuous calibration of chunking, retrieval, context size and prompts",work-moves-to-operations,Relocated work
+S014,T07,p.5 (Table 2),Semantic caching is recommended to bring down cost and latency,quality-vs-cost-latency,Business trade-offs
+S015,T08,p.1,Cascade matches the best single model with up to 98% lower cost on the tested tasks,quality-vs-cost-latency,Business trade-offs
+S016,T08,p.10,Learning the cascade needs labelled examples from a similar distribution and is an upfront cost,training-hidden-in-adapter,Relocated work
+S017,T08,p.10,Energy and carbon savings are named as a possible benefit but not measured; environmental impact is left to future work,cost-stands-in-for-impact,Sustainability gaps
+S018,T09,p.1,Routers cut cost more than two times without losing response quality on public benchmarks,quality-vs-cost-latency,Business trade-offs
+S019,T09,"p.1, p.10",The router itself is trained on preference data; users may add in-domain data when workloads differ,training-hidden-in-adapter,Relocated work
+S020,T10,p.1,"Added token sequences push queries to the expensive model, for open-source and commercial routers",adaptivity-vs-assurance,Business trade-offs
+S021,T10,p.13,In a test on a commercial router the attack raised processing cost by a factor of 1.7 on average,adaptivity-vs-assurance,Business trade-offs
+S022,T11,p.1-3,Adaptive test-time compute can replace a larger model on easy and medium questions,quality-vs-cost-latency,Business trade-offs
+S023,T11,p.2-3,"On the hardest questions, and as the ratio of inference to pre-training tokens rises, more pre-training is preferable",retraining-preferred,Limits of the no-retraining claim
+S024,T12,p.1-2,"Retraining too often wastes compute; retraining too rarely leaves a stale model. The decision should depend on data, model and queries",freshness-vs-consistency,Business trade-offs
+S025,T12,p.2,"Energy is listed as one form that retraining cost can take, next to money",cost-stands-in-for-impact,Sustainability gaps
+S026,E01,p.1,"Multi-purpose generative models use orders of magnitude more energy per 1,000 inferences than task-specific fine-tuned models",retraining-preferred,Limits of the no-retraining claim
+S027,E01,p.12 (Table 5),Inference energy equals training plus fine-tuning energy after about 200 to 590 million inferences for BLOOMz models,upfront-vs-per-query,Business trade-offs
+S028,E01,p.3,Embodied emissions are hard to include because hardware makers are not transparent,boundary-disagreement,Sustainability gaps
+S029,E02,p.1-2,Published per-prompt estimates differ by an order of magnitude because the measurement boundary is not agreed,boundary-disagreement,Sustainability gaps
+S030,E02,p.7,The same median prompt is 0.24 Wh in the full-stack method and 0.10 Wh in the narrow one,boundary-disagreement,Sustainability gaps
+S031,E02,p.5,"Model training, end-user devices and external networks are outside the boundary",boundary-disagreement,Sustainability gaps
+S032,E02,p.1,Reported emissions are market-based and include accelerator embodied emissions,boundary-disagreement,Sustainability gaps
+S033,E02,p.6,"Energy per prompt is skewed by low-utilisation models and high token counts, so the median is reported",adaptive-variance-and-rebound,Sustainability gaps
+S034,E03,p.11,Adaptive routing in one product gives 2.33 to 17.15 Wh for medium-length queries depending on reasoning level,adaptive-variance-and-rebound,Sustainability gaps
+S035,E03,p.12,Per-task efficiency gains are outpaced by growth in use,adaptive-variance-and-rebound,Sustainability gaps
+S036,E03,p.12,"Calls for system-level reporting of energy, water and carbon per inference",no-owner-for-inference-impact,Sustainability gaps
+S037,E03,p.13,Only actively assigned GPUs are counted; non-GPU power uses a fixed estimate,boundary-disagreement,Sustainability gaps
+S038,E04,p.10-11 (Table III),Agent-style test-time scaling uses 62 to 137 times the GPU energy of single-turn inference,adaptive-variance-and-rebound,Sustainability gaps
+S039,E04,p.1,Accuracy gains from more compute show rapidly diminishing returns,quality-vs-cost-latency,Business trade-offs
+S040,E05,p.4-5,Speculative decoding saves energy at small batch sizes and uses 25.65% more at batch size 128,adaptive-variance-and-rebound,Sustainability gaps
+S041,E05,p.1,Estimates from FLOPs or theoretical GPU utilisation understate real energy use,boundary-disagreement,Sustainability gaps
+S042,E06,p.1,Response length strongly predicts energy; prompt characteristics have minimal correlation with it,cost-stands-in-for-impact,Sustainability gaps
+S043,E06,p.2,Comparison of monitoring tools shows substantial measurement discrepancies,boundary-disagreement,Sustainability gaps
+S044,E07,"p.1, p.6","Efficiency lowers price and can raise consumption, so technical gains do not guarantee lower impact",adaptive-variance-and-rebound,Sustainability gaps
+S045,E07,p.1,A narrow focus on direct emissions misrepresents the footprint; business incentives matter,cost-stands-in-for-impact,Sustainability gaps
+S046,E08,p.3,Production models were retrained at cadences from hourly to weekly,work-moves-to-operations,Relocated work
+S047,E08,p.4 (Fig. 4),"Inference dominates the footprint of a language model, while training and inference are roughly equal for five recommendation models",upfront-vs-per-query,Business trade-offs
+S048,E08,p.5,"Operational power was optimised by 20% every six months, but infrastructure growth reduced the net effect",adaptive-variance-and-rebound,Sustainability gaps
+S049,E09,"web, results","Reports 1.14 gCO2e and 45 mL of water for a 400-token response, including upstream impacts, excluding user terminals",boundary-disagreement,Sustainability gaps
+S050,E09,"web, learnings",Recommends location-based electricity accounting and all significant upstream impacts,boundary-disagreement,Sustainability gaps
+S051,E09,"web, path",Asks buyers to put model size and efficiency into procurement criteria,no-owner-for-inference-impact,Sustainability gaps
+S052,E09,"web, learnings","Impact is roughly proportional to model size, so the right model for the use case matters",simpler-option-preferred,Limits of the no-retraining claim
+S053,P01,p.1,"9 of 11 participants put business efficiency first, with minimal attention to environmental sustainability",cost-stands-in-for-impact,Sustainability gaps
+S054,P01,p.1 and results (RQ2),"One participant monitored environmental effects; four tracked tokens, which some saw as a possible proxy",cost-stands-in-for-impact,Sustainability gaps
+S055,P01,p.7,Participants using off-the-shelf tools said large providers do not disclose environmental impact,no-owner-for-inference-impact,Sustainability gaps
+S056,P01,p.8 and results (RQ3),Ten participants reported no effect of the EU AI Act on their practice,no-owner-for-inference-impact,Sustainability gaps
+S057,P01,results (RQ2),Some avoided AI when a dashboard or smaller model was enough,simpler-option-preferred,Limits of the no-retraining claim
+S058,P02,"p.1, p.3",Awareness of sustainability is disconnected from practice; it is often measured after the fact,no-owner-for-inference-impact,Sustainability gaps
+S059,P02,p.22,Interviewees reuse pre-trained models to cut development cost and energy,cost-stands-in-for-impact,Sustainability gaps
+S060,P02,p.29,Survey respondents (203) name missing government incentives (36.45%) and missing metrics (30.54%) among the challenges,no-owner-for-inference-impact,Sustainability gaps
+S061,P03,"p.1, p.7",Engineers often prefer retraining on fresh data to advanced methods for distribution shift,retraining-preferred,Limits of the no-retraining claim
+S062,P03,p.7,Retraining cadence ranged from hourly to every few months and followed operational convenience,work-moves-to-operations,Relocated work
+S063,P03,p.7,Teams keep old or simple models as fallbacks and add rule layers,adaptivity-vs-assurance,Business trade-offs
+S064,P04,p.13-14,Model updating is constrained by concept drift and practical production concerns,work-moves-to-operations,Relocated work
+S065,P04,"p.4, p.9",Environmental impact appears in the workflow table under model training,reporting-centred-on-training,Sustainability gaps
+S066,V01,"web, alternatives to fine-tuning",Self-serve fine-tuning closed on 15 December 2026; users are pointed to few-shot prompting,convenience-vs-dependence,Business trade-offs
+S067,V01,"web, intro","Outputs can change when the prompt or the model snapshot changes, so evaluation must be repeated",work-moves-to-operations,Relocated work
+S068,V02,"web, RAG and fine-tuning",Both RAG and fine-tuning slow iteration and can introduce regressions; basic methods should be exhausted first,simpler-option-preferred,Limits of the no-retraining claim
+S069,V02,"web, good enough",The accuracy target is set from the business cost of failures and value of successes,quality-vs-cost-latency,Business trade-offs
+S070,V03,"web, benefits","Routing is presented as best quality at lowest cost, without orchestration work",quality-vs-cost-latency,Business trade-offs
+S071,V03,"web, considerations",Router cannot adjust to application-specific performance data; effectiveness depends on its initial training data,training-hidden-in-adapter,Relocated work
+S072,V03,"web, considerations",Router is optimised only for English prompts and works within one model family,convenience-vs-dependence,Business trade-offs
+S073,V04,"web, when to use agents",Agentic systems trade latency and cost for task performance; the simplest solution is recommended,simpler-option-preferred,Limits of the no-retraining claim
+S074,V04,"web, agents",Autonomy brings higher cost and possible compounding errors; testing and guardrails are advised,adaptivity-vs-assurance,Business trade-offs
+S075,V05,"web, pricing","Cache reads are billed at 0.1 times the base input price (lower for some models), writes at 1.25 or 2 times",cost-stands-in-for-impact,Sustainability gaps
+S076,V06,"web, pricing changes",Cache writes on Gemini 4 models become chargeable from 12 January 2027 while the read discount stays,convenience-vs-dependence,Business trade-offs
+S077,V06,"web, implicit caching",Implicit cache hits carry no guaranteed retention or saving,convenience-vs-dependence,Business trade-offs
+S078,V07,"web, cost",Fine-tuning has high upfront cost but can lower cost per inference at high volume; retrieval has the opposite structure,upfront-vs-per-query,Business trade-offs
+S079,V07,"web, decision tree","Frequent updates and citable answers point to RAG; behaviour, latency and volume point to fine-tuning",freshness-vs-consistency,Business trade-offs
+S080,V07,"web, maintenance",Retrieval pipelines need continuous monitoring of ingestion; fine-tuned models need re-evaluation at least quarterly,work-moves-to-operations,Relocated work
+S081,R01,"Annex XI, Sect. 1(2)(e)","Providers document known or estimated energy consumption of the model, listed with development-process information",reporting-centred-on-training,Sustainability gaps
+S082,R01,Art. 95(2)(b),"Assessing and minimising environmental impact, including use of AI, is a voluntary code-of-conduct item",no-owner-for-inference-impact,Sustainability gaps
+S083,R01,Art. 40(2),Standards are to cover lifecycle resource use of high-risk systems and energy-efficient development of general-purpose models,reporting-centred-on-training,Sustainability gaps
+S084,R01,Art. 15(4),High-risk systems that keep learning must control biased feedback loops,adaptivity-vs-assurance,Business trade-offs
+S085,R01,Art. 43(4),Changes pre-determined at the first conformity assessment are not a substantial modification,adaptivity-vs-assurance,Business trade-offs
+S086,R02,p.35 (MEASURE 2.12),Asks for assessment of the environmental impact of model training and management activities; inference is not named,reporting-centred-on-training,Sustainability gaps
+S087,R03,"web, equation and scope","Score combines operational energy, regional carbon intensity and embodied emissions per functional unit",boundary-disagreement,Sustainability gaps
+S088,R03,"web, exclusions",Market-based measures and offsets cannot lower the score,boundary-disagreement,Sustainability gaps
